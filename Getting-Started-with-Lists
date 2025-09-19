@@ -1,0 +1,33 @@
+list1=[1999,2000,2823]
+list2=[1,2,3,4,5,6,7,8,9]
+print(list1)
+print(len(list2))
+print(list1[1])
+print(list1[2:5])
+for loop in list1:
+    print(loop)
+list3=list1+list2
+print(list3)
+# function to check whether 
+# first and last character of words match
+def match_words(words):
+	ctr = 0
+	lst = []
+	for word in words:
+		if len(word) > 1 and word[0] == word[-1]:
+			ctr += 1
+			lst.append(word)
+	
+	print("List of words with first and last character same\n", lst)
+	return ctr
+	
+count = match_words(['abc', 'cfc','xyz', 'aba', '1221'])
+print("Number of words having first and last character same:", count)
+count=0
+for i in list1:
+    count+=i
+    avg=count/len(list1)
+print("sum= ",count)
+print("avg= ",avg)
+list1.sort()
+    
